@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  min-height: 100vh;
+}
+
+.notes-page {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.notes-page h1 {
+  font-size: 40px;
+}
+
+.notes-page p {
+  margin-top: 10px;
+  color: #555;
+}
+
+.form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  font-size: 16px;
+  width: 240px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #000;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.form button:hover {
+  opacity: 0.8;
+}
+
+.notes-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.note-box {
+  background: #fff;
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.note-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.note-box p {
+  margin-bottom: 6px;
+  word-break: break-word;
+}
